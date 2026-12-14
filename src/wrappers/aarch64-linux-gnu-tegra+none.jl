@@ -4,7 +4,7 @@ export cuda_inspect_driver, libcuda_compat, libcuda_debugger, libnvidia_gpucomp,
 JLLWrappers.@generate_wrapper_header("CUDA_Driver")
 JLLWrappers.@declare_library_product(libcuda_compat, "libcuda.so.1")
 JLLWrappers.@declare_library_product(libcuda_debugger, "libcudadebugger.so.1")
-JLLWrappers.@declare_library_product(libnvidia_gpucomp, "libnvidia-gpucomp.so.620.70.06")
+JLLWrappers.@declare_library_product(libnvidia_gpucomp, "libnvidia-gpucomp.so.620.70.10")
 JLLWrappers.@declare_library_product(libnvidia_nvvm, "libnvidia-nvvm.so.4")
 JLLWrappers.@declare_library_product(libnvidia_ptxjitcompiler, "libnvidia-ptxjitcompiler.so.1")
 JLLWrappers.@declare_library_product(libnvidia_tileiras, "libnvidia-tileiras.so.1")
@@ -25,7 +25,7 @@ function __init__()
 
     JLLWrappers.@init_library_product(
         libnvidia_gpucomp,
-        "lib/libnvidia-gpucomp.so.620.70.06",
+        "lib/libnvidia-gpucomp.so.620.70.10",
         nothing,
     )
 
